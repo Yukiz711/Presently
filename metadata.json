@@ -1,0 +1,7 @@
+{
+  "name": "Lumière - The Ritual Birthday Gift",
+  "description": "A digital birthday ritual designed to bring weight and warmth back to online greetings. Create a carefully orchestrated unboxing experience powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
